@@ -3,79 +3,160 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101112">
-  <title>Fred Bonilla — Under construction</title>
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      min-height: 100vh;
-      min-height: 100svh;
-      display: grid;
-      grid-template-rows: auto 1fr;
-      background: #101112;
-      color: #f6f5f2;
-      font-family: system-ui, sans-serif;
-    }
-    header {
-      width: min(90%, 70rem);
-      margin: auto;
-      padding: 1.75rem 0;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font: 600 0.95rem ui-monospace, monospace;
-    }
-    span { color: #ff914d; }
-    a { color: #c5c5c6; text-decoration: none; padding: .5rem 0; }
-    a:hover, a:focus-visible { color: #ff914d; text-decoration: underline; }
-    main {
-      display: grid;
-      align-content: center;
-      justify-items: center;
-      text-align: center;
-      padding: 2rem 1rem 12vh;
-    }
-    svg {
-      width: min(15rem, 60vw);
-      height: auto;
-      margin-bottom: 1.75rem;
-    }
-    h1 {
-      margin: 0;
-      font-size: clamp(2.25rem, 6vw, 4.5rem);
-      line-height: 1.08;
-      letter-spacing: -.055em;
-      text-wrap: balance;
-    }
-    p {
-      margin: 1.1rem 0 0;
-      color: #b4b5b8;
-      font-size: clamp(1rem, 2.2vw, 1.2rem);
-      line-height: 1.6;
-      text-wrap: balance;
-    }
-  </style>
+  <meta name="theme-color" content="#111114">
+  <meta name="description" content="Fred Bonilla’s portfolio. DevOps and platform engineering, Python automation, secure software delivery, observability, performance engineering, and mentorship.">
+  <title>Fred Bonilla — DevOps &amp; Platform Engineering</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body id="about">
+  <a class="skip" href="#main">Skip to content</a>
   <header>
-    <div><span aria-hidden="true">&gt;_</span> Fred Bonilla</div>
-    <a href="https://github.com/BonillaFred">GitHub <span aria-hidden="true">↗</span></a>
+    <div class="wrap bar">
+      <a class="brand" href="#about" aria-label="Fred Bonilla home">
+        <img src="invader.svg" width="39" height="33" alt="">
+        <span>Fred Bonilla</span>
+      </a>
+      <nav aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#toolkit">Toolkit</a>
+        <a class="github" href="https://github.com/BonillaFred">
+          GitHub
+          <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true">
+            <path fill="currentColor" d="M3 1h10v10h-2V5H9v2H7v2H5v2H3v2H1v-2h2V9h2V7h2V5h2V3H3z"/>
+          </svg>
+        </a>
+      </nav>
+    </div>
   </header>
-  <main>
-    <svg viewBox="0 0 120 80" width="240" height="160" aria-hidden="true" shape-rendering="crispEdges">
-      <!-- Pixel-art traffic cone -->
-      <path fill="#343537" d="M8 72h8v2H8zm12 0h80v2H20zm84 0h8v2h-8z"/>
-      <path fill="#ff914d" d="M54 10h12v8h3v10h3v10h3v10h3v10h3v6H39v-6h3V48h3V38h3V28h3V18h3z"/>
-      <path fill="#f6f5f2" d="M51 24h18v4h3v6H48v-6h3zM45 44h30v4h3v6H42v-6h3z"/>
-      <path fill="#612809" opacity=".28" d="M62 10h4v8h3v10h3v10h3v10h3v10h3v6H68V48h-2V34h-2V18h-2z"/>
-      <path fill="#ffbc85" d="M56 12h4v4h-4zM33 62h54v2H33z"/>
-      <path fill="#ff914d" d="M30 64h60v6H30zM21 32h4v4h-4zm76 12h3v3h-3z"/>
-      <path fill="#c75b22" d="M30 69h60v3H30zm50-5h10v5H80z"/>
-      <path fill="#ffd3ab" d="M85 10h2v5h5v2h-5v5h-2v-5h-5v-2h5zM30 47h2v3h3v2h-3v3h-2v-3h-3v-2h3z"/>
-    </svg>
-    <h1>Under construction<span>.</span></h1>
-    <p>I’m rebuilding my portfolio. Check back soon.</p>
+  <main id="main">
+    <section class="hero" aria-labelledby="name">
+      <div class="wrap intro">
+        <div>
+          <p class="role"><span aria-hidden="true">&gt;_</span> DevOps &amp; Platform Engineering</p>
+          <h1 id="name"><img src="name.svg" alt="Fred Bonilla" width="588" height="70"></h1>
+          <p class="bio">I build Python tools, automate software delivery, and use production data to track down performance bottlenecks.</p>
+          <a class="explore" href="#skills">
+            Explore skills
+            <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true">
+              <path fill="currentColor" d="M8 1h2v11h2v-2h2V8h2v3h-2v2h-2v2h-2v2H8v-2H6v-2H4v-2H2V8h2v2h2v2h2z"/>
+            </svg>
+          </a>
+        </div>
+        <img class="desk" src="desk.svg" alt="" width="480" height="344">
+      </div>
+    </section>
+
+    <section class="wrap section" id="skills" aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Core specializations</h2>
+      <div class="cards">
+        <details>
+          <summary>
+            <svg aria-hidden="true"><use href="skills.svg#servers"/></svg>
+            <strong>DevOps &amp; Platform Engineering</strong>
+            <span>I build reusable pipelines and provision infrastructure so teams can release software consistently.</span>
+          </summary>
+          <ul>
+            <li>Automate builds, tests, deployments, and rollbacks with shared CI/CD templates.</li>
+            <li>Manage container and artifact registries, self-hosted platforms, backups, and disaster recovery.</li>
+          </ul>
+        </details>
+        <details>
+          <summary>
+            <svg aria-hidden="true"><use href="skills.svg#terminal"/></svg>
+            <strong>Software Development &amp; Automation</strong>
+            <span>I write Python services, connect applications through REST APIs, and automate repetitive work.</span>
+          </summary>
+          <ul>
+            <li>Modernize legacy applications and integrate enterprise systems, with a focus on backend development.</li>
+            <li>Build automation frameworks and use automated tests and debugging to catch regressions.</li>
+          </ul>
+        </details>
+        <details>
+          <summary>
+            <svg aria-hidden="true"><use href="skills.svg#shield"/></svg>
+            <strong>Cybersecurity &amp; DevSecOps</strong>
+            <span>I integrate security checks into CI/CD pipelines and limit access based on each person’s role.</span>
+          </summary>
+          <ul>
+            <li>Automate user provisioning and apply least privilege, separation of duties, and secrets management policies.</li>
+            <li>Combine static and dynamic application testing with dependency and container scans. Prioritize fixes by risk and monitor compliance.</li>
+          </ul>
+        </details>
+        <details>
+          <summary>
+            <svg aria-hidden="true"><use href="skills.svg#chart"/></svg>
+            <strong>Data Analytics &amp; Observability</strong>
+            <span>I bring logs and metrics together in dashboards that help teams investigate production issues.</span>
+          </summary>
+          <ul>
+            <li>Build pipelines to collect, normalize, and validate data from applications and CSV files.</li>
+            <li>Correlate events, detect anomalies, and trace incidents to their root causes.</li>
+          </ul>
+        </details>
+        <details>
+          <summary>
+            <svg aria-hidden="true"><use href="skills.svg#speed"/></svg>
+            <strong>Performance Engineering &amp; Optimization</strong>
+            <span>I benchmark applications and run controlled experiments to see which changes improve performance.</span>
+          </summary>
+          <ul>
+            <li>Define key performance indicators with stakeholders and establish baselines for tracking trends.</li>
+            <li>Analyze system and process bottlenecks, compare possible fixes, and measure the results.</li>
+          </ul>
+        </details>
+        <details>
+          <summary>
+            <svg aria-hidden="true"><use href="skills.svg#chat"/></svg>
+            <strong>Technical Leadership &amp; Mentorship</strong>
+            <span>I lead technical projects and help teammates get up to speed through mentoring and documentation.</span>
+          </summary>
+          <ul>
+            <li>Translate business requirements into technical designs and explain tradeoffs to stakeholders.</li>
+            <li>Onboard colleagues, lead hands-on training, and document operating procedures for production support.</li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <section class="wrap section" id="toolkit" aria-labelledby="tools-heading">
+      <h2 id="tools-heading">Technical toolkit</h2>
+      <dl>
+        <div>
+          <dt>Languages</dt>
+          <dd>Python (primary), Bash, PowerShell, C, C++, C#, Java</dd>
+        </div>
+        <div>
+          <dt>Delivery &amp; automation</dt>
+          <dd>Git, GitLab CI/CD, GitHub Actions, Jenkins, Docker, Terraform, Ansible</dd>
+        </div>
+        <div>
+          <dt>Cloud &amp; infrastructure</dt>
+          <dd>Microsoft Azure, Linux, Windows Server, Proxmox, Kubernetes (foundational)</dd>
+        </div>
+        <div>
+          <dt>Data &amp; monitoring</dt>
+          <dd>Elasticsearch, Prometheus, Grafana, Grafana Loki, Windows PerfMon, MongoDB, SQL (foundational)</dd>
+        </div>
+        <div>
+          <dt>Security &amp; identity</dt>
+          <dd>Active Directory, LDAP, SSO, TLS, IAM, role-based access control, SonarQube, SAST and DAST</dd>
+        </div>
+        <div>
+          <dt>Service management</dt>
+          <dd>ServiceNow (operational experience), incident, problem and change management, IT asset tracking</dd>
+        </div>
+        <div>
+          <dt>Reporting &amp; collaboration</dt>
+          <dd>Microsoft Excel, Power BI, and SharePoint (basic)</dd>
+        </div>
+      </dl>
+    </section>
   </main>
+  <footer class="wrap">
+    <a href="https://github.com/BonillaFred">github.com/BonillaFred <span aria-hidden="true">↗</span></a>
+    <a href="#about">Back to top <span aria-hidden="true">↑</span></a>
+  </footer>
 </body>
 </html>

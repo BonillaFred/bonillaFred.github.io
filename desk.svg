@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 172" shape-rendering="crispEdges">
+  <defs>
+    <pattern id="scan" width="1" height="3" patternUnits="userSpaceOnUse">
+      <path fill="#0e1013" opacity=".32" d="M0 0h1v1H0z"/>
+    </pattern>
+    <pattern id="keys" width="7" height="5" patternUnits="userSpaceOnUse">
+      <path fill="#f3e4c9" d="M0 0h6v3H0z"/>
+      <path fill="#a39889" d="M0 3h6v1H0z"/>
+    </pattern>
+    <path id="star" d="M4 0h2v3h1v1h3v2H7v1H6v3H4V7H3V6H0V4h3V3h1z"/>
+    <g id="mount">
+      <path fill="#f4c579" d="M1 0h3v1h1v3H4v1H1V4H0V1h1z"/>
+      <path fill="#24222b" d="M1 1h3v3H1z"/>
+    </g>
+    <g id="chip">
+      <path fill="#dfc9a0" d="M2 0h2v20H2zm4 0h2v20H6zm4 0h2v20h-2zm4 0h2v20h-2z"/>
+      <path fill="#10131a" d="M0 3h18v15H0z"/>
+      <path fill="#363944" d="M1 3h16v12H1z"/>
+      <path fill="#52525a" d="M1 3h16v1H1zm0 1h1v10H1z"/>
+      <path fill="#898994" d="M3 5h2v2H3z"/>
+      <path fill="#242731" d="M6 9h8v1H6zm0 2h5v1H6z"/>
+    </g>
+    <g id="port">
+      <path fill="#242630" d="M0 1h14v11H0z"/>
+      <path fill="#b5b3aa" d="M1 0h12v10H1z"/>
+      <path fill="#fff0cb" d="M1 0h3v9H1zm4 0h6v1H5z"/>
+      <path fill="#767480" d="M11 2h2v7h-2z"/>
+      <path fill="#28212a" d="M2 7h10v3H2z"/>
+      <path fill="#f3c07c" d="M4 8h6v1H4z"/>
+    </g>
+    <g id="capacitor">
+      <path fill="#131b23" d="M0 2h8v8H0z"/>
+      <path fill="#7c8391" d="M0 1h8v5H0zM1 6h6v1H1z"/>
+      <path fill="#dfdcc2" d="M1 0h6v1h1v3H7v1H1V4H0V1h1z"/>
+      <path fill="#928b7c" d="M1 2h6v1H1z"/>
+    </g>
+    <pattern id="pins" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path fill="#15181f" d="M0 0h4v4H0z"/>
+      <path fill="#edb052" d="M1 1h2v2H1z"/>
+      <path fill="#ffeb9c" d="M1 1h1v1H1z"/>
+    </pattern>
+  </defs>
+
+  <!-- A dim, decorative tmux session sits behind the hardware. -->
+  <g font-family="monospace" font-size="5.6" opacity=".19" fill="#a4c8b0">
+    <path fill="none" stroke="#78bf95" d="M2.5 159V2.5h235V159M150.5 3v156M151 70.5h86"/>
+    <text x="6" y="11" fill="#ffc281"> 1  # portfolio.py</text>
+    <text x="6" y="20"> 2  import time</text>
+    <text x="6" y="29"> 3</text>
+    <text x="6" y="38"> 4  def build():</text>
+    <text x="6" y="47"> 5<tspan x="29">...</tspan></text>
+    <text x="6" y="56"> 6</text>
+    <text x="6" y="65"> 7  build()</text>
+    <text x="6" y="76" fill="#87a4e8">~<tspan x="6" dy="11">~</tspan><tspan x="6" dy="11">~</tspan><tspan x="6" dy="11">~</tspan><tspan x="6" dy="11">~</tspan></text>
+    <text x="6" y="155" fill="#ffc281">-- NORMAL --</text>
+    <text x="190" y="14">$ git status</text>
+    <text x="190" y="23">On branch main</text>
+    <text x="190" y="39">$ pytest -q</text>
+    <text x="190" y="48" fill="#97f6a3">...  [100%]</text>
+    <text x="190" y="65">$ <tspan fill="#ffb373">█</tspan></text>
+    <text x="219" y="155">bash</text>
+    <path fill="#79c992" opacity=".72" d="M2 160h236v10H2z"/>
+    <text x="5" y="167" fill="#070e0b" font-weight="bold">[fred]  0:vim*  1:bash-  2:logs</text>
+    <text x="234" y="167" text-anchor="end" fill="#070e0b" font-weight="bold">"localhost"  08:08</text>
+  </g>
+
+  <g fill="#ff9852">
+    <use href="#star" x="28" y="39"/>
+    <use href="#star" x="202" y="55"/>
+    <path d="M50 20h2v2h-2zM17 62h2v2h-2zM193 29h2v2h-2zM223 80h2v2h-2z"/>
+  </g>
+  <g fill="#ffe5be">
+    <use href="#star" transform="translate(178 6) scale(.7)"/>
+    <path d="M45 58h2v2h-2zM218 42h2v2h-2zM190 77h2v2h-2zM16 32h2v2h-2z"/>
+  </g>
+  <path fill="#090a0c" d="M12 128h202v3h12v4h-6v4h-54v9h30v7h-8v3H49v-4h-6v-4h10v-12H23v-3H12z"/>
+  <path fill="#393737" d="M3 131h7v2H3zm224 0h10v2h-10zM23 143h15v2H23zm-7 0h4v2h-4zm189 1h13v2h-13zm-5 0h3v2h-3z"/>
+
+  <!-- Jumper wires and two ribbon cables behind the boards -->
+  <g fill="none" stroke-width="3">
+    <path stroke="#9d3e34" d="M125 20V9h4V6h31v4h5v20"/>
+    <path stroke="#ff8255" d="M125 17V7h4V4h31v4h5v19"/>
+    <path stroke="#ffd582" d="M132 19v-7h24v4h3v13"/>
+    <path stroke="#70aaf4" d="M136 52h21m-21 7h21m-21 7h21"/>
+    <path stroke="#d95746" d="M136 47h21M79 84v18"/>
+    <path stroke="#efb84f" d="M86 84v18"/>
+    <path stroke="#80c4e4" d="M93 84v18"/>
+    <path stroke="#5ba7cb" d="M144 124h24v-4h4v-16"/>
+    <path stroke="#ff8759" d="M141 130h34v-4h4v-22"/>
+  </g>
+  <path fill="#736858" d="M109 85h20v17h-20z"/>
+  <path fill="#dfd3b3" d="M110 86h2v14h-2zm5 0h2v14h-2zm5 0h2v14h-2zm5 0h2v14h-2z"/>
+
+  <!-- Display board -->
+  <path fill="#0a1114" d="M54 17h3v-3h81v3h4v70h-3v3H57v-3h-3z"/>
+  <path fill="#14554a" d="M56 18h3v-2h77v2h4v67h-3v3H59v-3h-3z"/>
+  <path fill="#26926b" d="M56 18h3v-2h77v2h4v64h-3v3H59v-3h-3z"/>
+  <path fill="#75d8a1" d="M59 16h77v2H59zm-3 2h2v63h-2z"/>
+  <path stroke="#9ed17d" fill="none" d="M60 29h6m-4 0v8h-2v12h9m-4 5h-5v17h3v3h5m13-50v-4h13v4m5 0v-4h9v4m27 6v8h-3v4h6m0 29h-3V56h-4m-53 20v5h25v-5"/>
+  <use href="#mount" x="59" y="19"/>
+  <use href="#mount" x="132" y="19"/>
+  <use href="#mount" x="59" y="77"/>
+  <use href="#mount" x="132" y="77"/>
+  <path fill="url(#pins)" d="M68 20h12v4H68zm44 0h16v4h-16zm0 60h16v4h-16zM68 80h28v4H68zM136 44h4v24h-4z"/>
+  <path fill="#0f4b3b" d="M65 27h67v51H65z"/>
+  <path fill="#10161e" d="M65 25h66v51H65z"/>
+  <path fill="#44464c" d="M65 25h66v2H65zm0 2h2v47h-2z"/>
+  <path fill="#27292b" d="M69 29h58v43H69z"/>
+  <path fill="#44413c" d="M70 30h19v2H72v6h-2z"/>
+  <path fill="url(#scan)" d="M69 29h58v43H69z"/>
+  <g transform="translate(9 1) scale(.8)">
+  <path fill="#fd904b" d="M91 49h5v3h4v3h4v3h4v3h3v4h-3v3h-4v3h-4v3h-4v3h-5v-6h4v-3h4v-3h4v-4h-4v-3h-4v-3h-4zm22 23h17v5h-17z"/>
+  <path fill="#ffc08a" d="M91 49h5v2h-5zm22 23h17v1h-17z"/>
+  </g>
+  <path fill="#affe97" d="M98 80h4v2h-4zM60 59h2v4h-2z"/>
+  <path fill="#ffd46e" d="M104 80h3v2h-3z"/>
+
+  <!-- Vertical expansion board -->
+  <path fill="#09191e" d="M151 26h3v-3h29v3h4v84h-3v3h-30v-3h-3z"/>
+  <path fill="#1a5363" d="M153 26h3v-1h25v1h4v83h-3v2h-26v-2h-3z"/>
+  <path fill="#28849a" d="M153 26h30v2h2v78h-2v2h-30z"/>
+  <path fill="#6acfc9" d="M153 26h30v2h-30zm0 2h2v78h-2z"/>
+  <path fill="none" stroke="#8cc9b3" d="M162 32v6h7v7m12-8v4h-5v7m-18 4h9m-9 7h7m3 0v6h7v5m-13-9v5h-5v12h6m18-31v23h-5m-9 7v8h9v8h7m-21-10v9h-5v7m14-9v14"/>
+  <use href="#mount" x="177" y="29"/>
+  <use href="#mount" x="156" y="100"/>
+  <use href="#chip" x="161" y="41"/>
+  <use href="#chip" x="161" y="67"/>
+  <path fill="url(#pins)" d="M156 28h12v8h-12zM156 44h4v24h-4zm12 56h16v8h-16z"/>
+  <path fill="#131a24" d="M165 89h15v7h-15z"/>
+  <path fill="#83ff9c" d="M167 91h3v3h-3z"/>
+  <path fill="#ffe390" d="M171 91h3v3h-3z"/>
+  <path fill="#ff6c53" d="M175 91h3v3h-3z"/>
+
+  <!-- Processor board with a socket, capacitors, and two ports -->
+  <path fill="#0c1015" d="M61 98h3v-3h83v3h3v32h-3v3H64v-3h-3z"/>
+  <path fill="#185845" d="M63 99h3v-2h79v2h3v30h-3v2H66v-2h-3z"/>
+  <path fill="#2e9161" d="M63 99h3v-2h79v2h3v27h-3v2H66v-2h-3z"/>
+  <path fill="#88d48c" d="M66 97h79v2H66zm-3 2h2v26h-2z"/>
+  <path fill="none" stroke="#c0d475" d="M70 103v5h7v3h18m-14-10v5h16m-8-5v3h11m-14 20h3v-8h7m12-12h8v6h25v-6m-22 6v4h17v8h7m-38 2v2h13v-9h5v7m-48-8h5v6h6"/>
+  <use href="#mount" x="66" y="100"/>
+  <use href="#mount" x="140" y="100"/>
+  <use href="#mount" x="140" y="121"/>
+  <use href="#capacitor" x="69" y="110"/>
+  <use href="#capacitor" x="79" y="110"/>
+  <path fill="url(#pins)" d="M76 100h20v4H76zm32 0h24v4h-24zm-16 8h24v12H92z"/>
+  <use href="#chip" x="95" y="105"/>
+  <path fill="#ffc06a" d="M69 122h5v3h-5zm8 0h4v3h-4z"/>
+  <use href="#port" x="115" y="118"/>
+  <use href="#port" x="130" y="118"/>
+
+  <!-- Leaves and terracotta pot -->
+  <path fill="#46604b" d="M32 111V93h-8v-5h9v7h4V82h3v14h5v-6h6v7h-7v4h-5v10z"/>
+  <path fill="#668858" d="M35 91h-5V80h-3V67h5v3h5v5h4v13h-3v6h-3zm7 3V81h4v-5h5v-3h5v13h-4v5h-6v3zM29 99H18v-4h-5v-5H9v-9h8v3h6v4h4v5h5v9h-3zm13 6v-6h5v-4h8v-3h6v6h-5v4h-6v3z"/>
+  <path fill="#a6b975" d="M27 67h4v5h3v8h-3v-5h-4zM9 81h8v3h6v4h-7v-3H9zm37-5h5v-3h5v4h-5v4h-5v6h-3v-6h3zm1 19h8v3h-8z"/>
+  <path fill="#302525" d="M16 104h41v11h-4v10h-3v7H23v-7h-3v-10h-4z"/>
+  <path fill="#bf6038" d="M22 114h29v10h-3v6H25v-6h-3z"/>
+  <path fill="#f29359" d="M23 115h19v8h-2v6H26v-6h-3z"/>
+  <path fill="#8e422d" d="M22 113h29v5H22z"/>
+  <path fill="#ffab6f" d="M18 106h37v7H18z"/>
+  <path fill="#d77541" d="M43 106h12v7H43z"/>
+  <path fill="#ffd092" d="M20 107h19v2H20z"/>
+
+  <!-- Soda bottle with a contoured base and a ribbed cap -->
+  <g transform="translate(189 67)">
+    <path fill="#0b0a10" d="M10 0h12v2h1v9h-1v4h2v4h3v3h2v4h2v20h-1v4h-1v5h1v4h1v8h-2v2h-4v1H7v-1H3v-2H1v-8h1v-4h1v-5H2v-4H1V26h2v-4h2v-3h3v-4h2v-4H9V2h1z"/>
+    <path fill="#857574" d="M11 7h10v10h2v3h2v3h2v3h2v20h-1v4h-1v6h1v4h1v6h-2v1H5v-1H3v-6h1v-4h1v-6H4v-4H3V26h2v-3h2v-3h2v-3h2z"/>
+    <path fill="#381e1d" d="M12 14h8v4h2v3h2v3h2v3h2v18h-1v4h-1v8h1v4h1v4H4v-4h1v-4h1v-8H5v-4H4V27h2v-3h2v-3h2v-3h2z"/>
+    <path fill="#21131a" d="M16 14h4v4h2v3h2v3h2v4h-8v-5h-2zM13 46h14v3h-1v8h1v4h1v4h-4v-3h-2v4h-5v-5h-3v5H9v-5h1v-6h1v-4h2z"/>
+    <path fill="#b36845" d="M12 14h7v2h-7zM8 22h3v2H8zm-2 3h2v3H6zM7 49h2v8H7zm-1 9h2v5H6z"/>
+    <path fill="#f5d9b8" d="M12 10h2v4h-2zm-2 8h2v3h-2zm-2 3h2v2H8zm-2 3h2v3H6zm0 24h2v5H6zm-1 12h2v3H5z"/>
+    <path fill="#a49691" d="M12 64h2v3h-2zm8 1h2v2h-2zm5-6h1v4h-1zm-1-10h1v5h-1z"/>
+    <path fill="#ac1c29" d="M10 2h12v6H10zm0 7h12v2H10z"/>
+    <path fill="#fa3336" d="M10 2h10v5H10zm0 7h8v1h-8z"/>
+    <path fill="#ff9180" d="M11 2h8v1h-8zm0 2h1v2h-1zm3 0h1v2h-1z"/>
+    <!-- ZERO in pixel lettering -->
+    <path fill="#1a171d" d="M2 28h28v18H2z"/>
+    <path fill="#fa3a3d" d="M2 28h28v1H2zm0 17h28v1H2z"/>
+    <g fill="#fff2df" fill-rule="evenodd">
+      <path d="M5 33h5v3H9v1H8v1H7v1h3v2H5v-3h1v-1h1v-1h1v-1H5z"/>
+      <path d="M11 33h4v2h-2v1h2v2h-2v1h2v2h-4z"/>
+      <path d="M16 33h4v1h1v4h-1v1h1v2h-2v-2h-1v2h-2zm2 2v2h1v-2z"/>
+      <path d="M23 33h3v1h1v6h-1v1h-3v-1h-1v-6h1zm1 2v4h1v-4z"/>
+    </g>
+    <path fill="#fff" opacity=".22" d="M3 29h1v16H3zM28 30h1v13h-1z"/>
+  </g>
+
+  <!-- Keyboard and wired mouse -->
+  <path fill="none" stroke="#837975" stroke-width="2" d="M137 128v3h22v2h13v3h6v4M122 128v6"/>
+  <path fill="#b1a695" d="M168 140h4v-2h11v2h5v4h3v9h-3v2h-20v-2h-3v-9h3z"/>
+  <path fill="#e9dac0" d="M168 141h4v-2h10v2h4v3h2v6h-20z"/>
+  <path fill="#776d66" d="M166 150h24v2h-24zm10-11h2v5h-2zm-8 5h19v1h-19z"/>
+  <path fill="#0d0d10" d="M55 131h100v7h3v7h3v12H44v-12h4v-7h4v-4h3z"/>
+  <path fill="#a39889" d="M56 133h97v6h3v7h3v9H46v-8h4v-7h3v-4h3z"/>
+  <path fill="#ebddc4" d="M56 133h97v6h3v7h3v5H46v-4h4v-7h3v-4h3z"/>
+  <path fill="#635b53" d="M58 135h91v4h2v5h2v5H52v-5h2v-5h4z"/>
+  <path fill="url(#keys)" d="M58 135h91v4H58zm-2 5h95v4H56zm-2 5h98v4H54z"/>
+  <path fill="#f4e5cd" d="M76 145h38v3H76zm54-5h9v3h-9z"/>
+  <path fill="#fa8741" d="M140 140h10v3h-10zm-82-5h5v3h-5z"/>
+</svg>
